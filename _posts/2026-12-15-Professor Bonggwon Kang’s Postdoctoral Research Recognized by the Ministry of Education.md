@@ -28,10 +28,11 @@ We extend our sincere congratulations to Professor Kang on this distinguished ac
 
 ---
 
-**Postdoctoral Research at SimPL Lab**
 - **Project Title:** An AI-Integrated Simulation Optimization for Smart Storage/Retrieval Systems
 - **Postdoctoral Research Period:** September 2024 – February 2026
 - **Funding Program:** Domestic Postdoctoral Fellowship Program, Ministry of Education
+
+This research was conducted at SimPL Lab, Department of Industrial Engineering, Pusan National University, during Professor Kang’s postdoctoral fellowship.
 <br>
 
 <br>
