@@ -20,9 +20,18 @@ last_modified_at: 2026-12-15
 <br>
 We are pleased to announce that Professor Bonggwon Kang’s postdoctoral research has been recognized by the Ministry of Education as one of the 50 outstanding academic research achievements of 2026. His research was among the 20 achievements selected in the field of science and engineering.
 
-Professor Kang, formerly a member of our laboratory and now a faculty member at Kumoh National Institute of Technology, conducted this research through the Domestic Postdoctoral Fellowship Program supported by the Ministry of Education. The program provides early-career researchers with opportunities to pursue independent research and strengthen their research capabilities at domestic research institutions.
+Professor Kang, currently a faculty member at Kumoh National Institute of Technology, conducted this research as a postdoctoral researcher in our laboratory through the Domestic Postdoctoral Fellowship Program supported by the Ministry of Education.
 
-We extend our sincere congratulations to Professor Kang on this outstanding achievement and wish him continued success in his academic career.
+The program provides early-career researchers with opportunities to pursue independent research and strengthen their research capabilities at research institutions in Korea.
+
+We extend our sincere congratulations to Professor Kang on this distinguished achievement and wish him continued success in his academic career.
+
+---
+
+**Postdoctoral Research at SimPL Lab**
+- **Project Title:** An AI-Integrated Simulation Optimization for Smart Storage/Retrieval Systems
+- **Postdoctoral Research Period:** September 2024 – February 2026
+- **Funding Program:** Domestic Postdoctoral Fellowship Program, Ministry of Education
 <br>
 
 <br>
